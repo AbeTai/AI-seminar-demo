@@ -95,10 +95,10 @@ def main() -> None:
         st.subheader("4) Answering")
         answer_mode = st.selectbox("Mode", ["Gemini", "Extractive"], index=["Gemini", "Extractive"].index(answering.mode))
         gemini_chat_model = st.text_input("Gemini Model", value=answering.gemini_model)
-        if os.environ.get("GEMINI_API_KEY"):
-            st.caption("GEMINI_API_KEY loaded from .env")
-        else:
-            st.warning("GEMINI_API_KEY is not set. Add it to your .env.")
+        # if os.environ.get("GEMINI_API_KEY"):
+        #     st.caption("GEMINI_API_KEY loaded from .env")
+        # else:
+        #     st.warning("GEMINI_API_KEY is not set. Add it to your .env.")
 
         st.divider()
         st.info("各ステップは調整しながら実行できます。デバッグ出力は下部に表示。")
