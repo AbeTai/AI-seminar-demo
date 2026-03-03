@@ -1,0 +1,27 @@
+[project]
+name = "rag-demo-streamlit"
+version = "0.1.0"
+description = "Beginner-friendly RAG demo: chunking, embeddings, similarity, retrieval, answer"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "AI-seminar-demo" }
+]
+dependencies = [
+  "streamlit>=1.31",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "openai>=1.30.0",
+  "transformers>=4.39",
+  "torch>=2.1",
+  "sentencepiece>=0.1.99",
+  "sentence-transformers>=2.6.1",
+  "google-generativeai>=0.7.2",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.pip]
+generate-hashes = false

@@ -1,0 +1,9 @@
+RAG（Retrieval-Augmented Generation）は、外部知識を検索してから生成モデルに渡すことで、より正確で根拠のある回答を得るための一般的な手法です。例えば、「東京タワーの高さは？」という質問に対して、まずドキュメントから関連するチャンクを取り出し、その情報をプロンプトに追加して回答します。
+
+Retrieval-Augmented Generation (RAG) blends search with generation. Instead of asking an LLM to “remember everything,” we retrieve relevant text chunks from a knowledge base, then pass them to the model to ground the answer. This demo walks through chunking, embedding, dot-product similarity, retrieval, and answering.
+
+Chunking splits a document into smaller pieces so that we can embed them and compare to a query. For example, we might split by sentences or by fixed word counts with overlap. Embedding turns text into numbers (vectors). The similarity between vectors (e.g., via dot product) reflects how related two texts are.
+
+このデモでは、簡単なBoW/TF-IDFベースの埋め込みと内積による類似度を使って、クエリに最も関連するチャンクを見つけます。その後、該当チャンクをプロンプトに追加して回答の元にします。APIキーがあればOpenAIに投げることもできますが、キーがない場合は抽出型の簡易回答を返します。
+
+Finally, keep in mind that real-world RAG systems use stronger embeddings and often vector databases to scale. But the core ideas here stay the same.
